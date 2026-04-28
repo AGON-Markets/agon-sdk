@@ -1,0 +1,66 @@
+{
+  "name": "@agon_markets/sdk",
+  "version": "0.1.0-alpha",
+  "description": "TypeScript SDK for the AGON prediction market protocol on Base",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "pnpm build"
+  },
+  "keywords": [
+    "agon",
+    "prediction-market",
+    "base",
+    "viem",
+    "web3",
+    "typescript",
+    "sdk"
+  ],
+  "author": "AGON Markets <agon.oracle@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AGON-Markets/agon-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AGON-Markets/agon-sdk/issues"
+  },
+  "homepage": "https://github.com/AGON-Markets/agon-sdk#readme",
+  "peerDependencies": {
+    "viem": "^2.0.0"
+  },
+  "dependencies": {
+    "@agon_markets/abis": "0.1.0-testnet-base-sepolia"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.7.0",
+    "viem": "^2.0.0",
+    "vitest": "^3.0.0"
+  }
+}
